@@ -1,5 +1,6 @@
 ```javascript
 {
+  "defaultDestination": "wwwroot/"
   "version": "1.0",
   "defaultProvider": "cdnjs",
   "libraries": [
