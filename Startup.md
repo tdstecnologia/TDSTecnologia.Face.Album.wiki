@@ -19,5 +19,5 @@ public class Startup
 services.AddMvc();
 app.UseDeveloperExceptionPage();
 app.UseMvcWithDefaultRoute();
-app.UseStaticFiles();Startup
+app.UseStaticFiles();
 ```
