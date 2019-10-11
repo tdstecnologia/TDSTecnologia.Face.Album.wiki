@@ -21,3 +21,17 @@ app.UseDeveloperExceptionPage();
 app.UseMvcWithDefaultRoute();
 app.UseStaticFiles();
 ```
+
+```c#
+services.AddEntityFrameworkNpgsql()
+             .AddDbContext<AppContexto>(options => options.UseNpgsql(Configuration.GetConnectionString("AppConnection")));
+```
+
+```c#
+public IConfiguration Configuration { get; }
+
+public Startup(IConfiguration configuration)
+{
+    Configuration = configuration;
+}
+```
