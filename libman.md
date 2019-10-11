@@ -1,4 +1,4 @@
-```javascript
+```json
 {
   "defaultDestination": "wwwroot/"
   "version": "1.0",
