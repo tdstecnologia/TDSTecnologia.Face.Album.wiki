@@ -1,5 +1,5 @@
 ```c#
-[Table("tb01_imagem")]
+[Table("tb02_imagem")]
 public class Imagem
 {
     [Key]
