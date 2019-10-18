@@ -4,6 +4,9 @@ private readonly AppContexto _context;
 public AlbumController(AppContexto context)
 {
     _context = context;
+
+_context.Add(album);
+_context.SaveChanges();
 }
 
 
