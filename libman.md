@@ -1,6 +1,6 @@
 ```json
 {
-  "defaultDestination": "wwwroot/"
+  "defaultDestination": "wwwroot/",
   "version": "1.0",
   "defaultProvider": "cdnjs",
   "libraries": [
@@ -14,24 +14,21 @@
     },
     {
       "library": "jquery@3.4.1",
-      "destination": "wwwroot/lib/jquery/",
-      "files": [
-        "jquery.min.js"
-      ]
+      "destination": "wwwroot/lib/jquery/"
     },
     {
       "library": "jquery-validate@1.19.1",
       "destination": "wwwroot/lib/jquery-validate/",
       "files": [
-        "additional-methods.js",
-        "jquery.validate.js"
+        "jquery.validate.min.js",
+        "additional-methods.min.js"
       ]
     },
     {
       "library": "jquery-validation-unobtrusive@3.2.11",
       "destination": "wwwroot/lib/jquery-validation-unobtrusive/",
       "files": [
-        "jquery.validate.unobtrusive.js"
+        "jquery.validate.unobtrusive.min.js"
       ]
     }
   ]
