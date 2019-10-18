@@ -1,4 +1,20 @@
 ```c#
+[HttpGet]
+
+[HttpPost]
+
+
+public IActionResult Novo(Album album)
+{
+    if (ModelState.IsValid)
+    {
+        return RedirectToAction(nameof(Index));
+    }
+    return View(album);
+}
+```
+
+```c#
 public class HomeController : Controller
 {
 
