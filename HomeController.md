@@ -1,4 +1,8 @@
 ```c#
+using System.Linq;
+
+return View(_context.Albuns.ToList());
+
 private readonly AppContexto _context;
 
 public AlbumController(AppContexto context)
