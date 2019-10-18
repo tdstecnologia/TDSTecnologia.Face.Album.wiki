@@ -1,4 +1,13 @@
 ```html
+<th>
+    Ações
+</th>
+
+<td>
+    <a asp-action="Alterar" asp-route-id="@item.AlbumId" class="btn btn-sm btn-warning">Atualizar</a>
+</td>
+
+
 @model IEnumerable<TDSTecnologia.FaceAlbum.Web.Models.Album>
 
 @{
