@@ -1,4 +1,12 @@
 ```c#
+private readonly AppContexto _context;
+
+public AlbumController(AppContexto context)
+{
+    _context = context;
+}
+
+
 [HttpGet]
 
 [HttpPost]
