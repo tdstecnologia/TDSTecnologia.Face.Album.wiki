@@ -16,6 +16,15 @@ public class Startup
 ```
 
 ```c#
+app.UseDeveloperExceptionPage();
+app.UseMvcWithDefaultRoute();
+app.UseStaticFiles();
+app.UseMvc(options => {
+    options.MapRoute(name: "default", template:"{controller=Album}/{action=Index}/{id?}");
+});
+```
+
+```c#
 services.AddMvc();
 app.UseDeveloperExceptionPage();
 app.UseMvcWithDefaultRoute();
