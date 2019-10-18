@@ -14,6 +14,9 @@ public void ConfigureServices(IServiceCollection services)
      .AddDbContext<AppContexto>(options => options.UseNpgsql(Configuration.GetConnectionString("AppConnection")));
 }
 
+services.AddEntityFrameworkNpgsql()
+     .AddDbContext<AppContexto>(options => options.UseNpgsql(Configuration.GetConnectionString("AppConnection")));
+
 public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 {
     app.UseDeveloperExceptionPage();
