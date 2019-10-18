@@ -1,4 +1,15 @@
 ```c#
+public class Album
+{
+    public int AlbumId { get; set; }
+    public string Titulo { get; set; }
+    public string Descricao { get; set; }
+    public string Capa { get; set; }
+    public DateTime DataFoto { get; set; }
+}
+```
+
+```c#
 [Table("tb01_album")]
 public class Album
 {
