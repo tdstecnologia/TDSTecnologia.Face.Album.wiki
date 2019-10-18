@@ -1,4 +1,6 @@
 ```html
+<a asp-action="Detalhe" asp-route-id="@item.AlbumId" class="btn btn-sm btn-primary">Fotos</a> |
+
 <th>
     Ações
 </th>
