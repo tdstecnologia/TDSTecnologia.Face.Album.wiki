@@ -1,4 +1,6 @@
 ```c#
+
+
 public IConfiguration Configuration { get; }
 
 public Startup(IConfiguration configuration)
@@ -29,6 +31,7 @@ public class AppContexto : DbContext
     public AppContexto(DbContextOptions<AppContexto> opcoes) : base(opcoes)
     {
     }
+public DbSet<Album> Albuns { get; set; }
 }
 
 
